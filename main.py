@@ -1,18 +1,19 @@
-"""Mirror note v5: sentence added -- life, with parole for coffee.
+"""Mirror note v6: the courtroom gains a witness.
 
-v4 convicted. v5 sentences: a lifetime of mornings, which turns
-the joke into a vow, and the coffee parole keeps it a note a
-real partner would actually leave on a mirror.
+v5 convicted and sentenced. v6 adds a second character -- the
+cat, called as witness -- and closes the appeal, so the note
+now has evidence, witness, sentence, and the coffee parole.
 Gate: entry.txt, 1-140 characters, one line.
 """
 
 import os
 
-# Revision: parole last, the smallest mercy after the vow.
+# Revision: a plain witness is flat; a bribed cat is a character,
+# and dropping "the" buys the room for it inside 140.
 NOTE = (
-    "Morning, gorgeous. Evidence: my hoodie, drowned socks, "
-    "hostage toothbrush. Sentence: a lifetime of mornings. "
-    "Parole: coffee."
+    "Morning, gorgeous. Evidence: my hoodie, hostage toothbrush. "
+    "Witness: cat, bribed. Sentence: lifetime mornings. "
+    "No appeal. Parole: coffee."
 )
 
 
