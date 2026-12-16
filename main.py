@@ -1,19 +1,19 @@
-"""Mirror note v6: the courtroom gains a witness.
+"""Mirror note v7: the witness is promoted to judge.
 
-v5 convicted and sentenced. v6 adds a second character -- the
-cat, called as witness -- and closes the appeal, so the note
-now has evidence, witness, sentence, and the coffee parole.
+v6 called the cat as a bribed witness. v7 seats the cat on
+the bench, names the bribe, and denies the appeal outright,
+ending on the coffee invitation that keeps it warm.
 Gate: entry.txt, 1-140 characters, one line.
 """
 
 import os
 
-# Revision: a plain witness is flat; a bribed cat is a character,
-# and dropping "the" buys the room for it inside 140.
+# Revision: name the bribe (tuna) and deny the appeal in court
+# language; both fit because "my" and the parole clause left.
 NOTE = (
-    "Morning, gorgeous. Evidence: my hoodie, hostage toothbrush. "
-    "Witness: cat, bribed. Sentence: lifetime mornings. "
-    "No appeal. Parole: coffee."
+    "Morning, gorgeous. Evidence: hoodie, hostage toothbrush. "
+    "Judge: cat, bribed with tuna. Sentence: lifetime mornings. "
+    "Appeal denied. Coffee?"
 )
 
 
