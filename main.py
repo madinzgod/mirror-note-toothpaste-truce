@@ -1,17 +1,17 @@
-"""Mirror note v2: three specific morning crimes, one warm verdict.
+"""Mirror note v3: the crimes get evidence, the verdict gets a vow.
 
-v1 was a toothpaste nag plus compliment. v2 replaces the nag
-with a recognisable scene (mug, sink, hair) and lands the
-compliment as punchline, so it reads as affection, not chores.
+v2 listed mess. v3 adds proof of a shared life (my hoodie, your
+playlist, two mugs) so the compliment is earned by history, not
+just this morning, and ends on choosing them again daily.
 Gate: entry.txt, 1-140 characters, one line.
 """
 
 import os
 
-# Revision: crimes escalate mug -> sink -> hair, verdict last.
+# Revision: bathroom chosen before you, so the vow escalates.
 NOTE = (
-    "Morning, gorgeous: toothbrush in my mug, socks in the sink, "
-    "hair doing parkour - still the best decision in this bathroom."
+    "Morning, gorgeous: my hoodie, your playlist, socks in the "
+    "sink, hair in revolt - I'd still pick this bathroom, and you."
 )
 
 
