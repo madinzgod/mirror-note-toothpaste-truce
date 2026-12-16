@@ -1,17 +1,17 @@
-"""Mirror note v3: the crimes get evidence, the verdict gets a vow.
+"""Mirror note v4: a courtroom in the bathroom.
 
-v2 listed mess. v3 adds proof of a shared life (my hoodie, your
-playlist, two mugs) so the compliment is earned by history, not
-just this morning, and ends on choosing them again daily.
+v3 chose them. v4 puts the evidence on trial -- hoodie stolen,
+socks drowned, toothbrush hostage -- then acquits on the one
+charge that matters, which is funnier and warmer at once.
 Gate: entry.txt, 1-140 characters, one line.
 """
 
 import os
 
-# Revision: bathroom chosen before you, so the vow escalates.
+# Revision: evidence escalates hoodie -> socks -> hostage.
 NOTE = (
-    "Morning, gorgeous: my hoodie, your playlist, socks in the "
-    "sink, hair in revolt - I'd still pick this bathroom, and you."
+    "Morning, gorgeous. Evidence: my hoodie, drowned socks, "
+    "toothbrush hostage. Verdict: guilty of being my favourite."
 )
 
 
