@@ -1,17 +1,18 @@
-"""Mirror note v4: a courtroom in the bathroom.
+"""Mirror note v5: sentence added -- life, with parole for coffee.
 
-v3 chose them. v4 puts the evidence on trial -- hoodie stolen,
-socks drowned, toothbrush hostage -- then acquits on the one
-charge that matters, which is funnier and warmer at once.
+v4 convicted. v5 sentences: a lifetime of mornings, which turns
+the joke into a vow, and the coffee parole keeps it a note a
+real partner would actually leave on a mirror.
 Gate: entry.txt, 1-140 characters, one line.
 """
 
 import os
 
-# Revision: evidence escalates hoodie -> socks -> hostage.
+# Revision: parole last, the smallest mercy after the vow.
 NOTE = (
     "Morning, gorgeous. Evidence: my hoodie, drowned socks, "
-    "toothbrush hostage. Verdict: guilty of being my favourite."
+    "hostage toothbrush. Sentence: a lifetime of mornings. "
+    "Parole: coffee."
 )
 
 
